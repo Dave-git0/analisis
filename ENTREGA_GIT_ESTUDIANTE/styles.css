@@ -227,3 +227,80 @@ tr:last-child td {
   En la clase se agregarán aquí los estilos de la mejora incremental:
   controles, tarjetas KPI, paneles de análisis y barras visuales.
 */
+
+css
+/* ===================================== */
+/* PANEL DE ANÁLISIS */
+/* ===================================== */
+
+.panel-analisis {
+  display: grid;
+  gap: 24px;
+}
+
+.filtros {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.filtros label {
+  font-weight: 700;
+}
+
+.filtros select {
+  max-width: 320px;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid var(--borde);
+}
+
+.kpis {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.kpi {
+  background: #f8fbff;
+  border: 1px solid var(--borde);
+  border-radius: 18px;
+  padding: 20px;
+}
+
+.kpi h3 {
+  margin-top: 0;
+  color: var(--texto-suave);
+}
+
+.kpi strong {
+  font-size: 2rem;
+  color: var(--azul-oscuro);
+}
+
+.resumen-categorias {
+  background: #fbfdff;
+  border: 1px solid var(--borde);
+  border-radius: 18px;
+  padding: 20px;
+}
+
+.resumen-categorias ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.interpretacion {
+  background: #eef6ff;
+  border-left: 6px solid var(--azul);
+  padding: 18px;
+  border-radius: 16px;
+}
+
+@media (max-width: 720px) {
+
+  .kpis {
+    grid-template-columns: 1fr;
+  }
+
+}

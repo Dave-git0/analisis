@@ -1,3 +1,4 @@
+```html
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -16,52 +17,78 @@
         <a href="#analisis">Análisis</a>
       </div>
     </nav>
+
     <section class="hero__contenido">
       <p class="etiqueta">Semana 12 · Proyecto base</p>
+
       <h1>Datos rurales almacenados</h1>
+
       <p>
         Este sitio muestra registros de productos rurales. Durante la clase se
         agregará una mejora incremental: un panel para analizar estos datos.
       </p>
-      <a class="boton boton--claro" href="#datos">Ver datos actuales</a>
+
+      <a class="boton boton--claro" href="#datos">
+        Ver datos actuales
+      </a>
     </section>
   </header>
 
   <main>
+
     <section class="seccion" id="contexto" aria-labelledby="titulo-contexto">
       <p class="etiqueta">Contexto</p>
-      <h2 id="titulo-contexto">Feria rural de la Vereda El Progreso</h2>
+
+      <h2 id="titulo-contexto">
+        Feria rural de la Vereda El Progreso
+      </h2>
+
       <p>
         La comunidad tiene productos, productores, cantidades, precios y veredas
         registradas. Por ahora el sitio solo muestra los datos en una tabla.
       </p>
+
       <div class="tarjetas-contexto">
+
         <article>
           <h3>Situación actual</h3>
-          <p>El sistema tiene datos almacenados y los muestra en una tabla.</p>
+          <p>
+            El sistema tiene datos almacenados y los muestra en una tabla.
+          </p>
         </article>
+
         <article>
           <h3>Problema</h3>
-          <p>La tabla permite ver datos, pero no ayuda a interpretarlos rápidamente.</p>
+          <p>
+            La tabla permite ver datos, pero no ayuda a interpretarlos rápidamente.
+          </p>
         </article>
+
         <article>
           <h3>Mejora por construir</h3>
-          <p>Crear un panel que calcule indicadores y permita filtrar la información.</p>
+          <p>
+            Crear un panel que calcule indicadores y permita filtrar la información.
+          </p>
         </article>
+
       </div>
     </section>
 
     <section class="seccion" id="datos" aria-labelledby="titulo-datos">
+
       <div class="seccion__encabezado">
         <div>
           <p class="etiqueta">Datos almacenados</p>
+
           <h2 id="titulo-datos">Registros actuales</h2>
+
           <p>
             Esta tabla se genera desde JavaScript usando los datos almacenados
             en el archivo <strong>script.js</strong>.
           </p>
         </div>
       </div>
+
       <div class="tabla-contenedor">
         <table>
           <thead>
@@ -75,28 +102,93 @@
               <th>Valor estimado</th>
             </tr>
           </thead>
+
           <tbody id="tablaDatos"></tbody>
         </table>
       </div>
     </section>
 
-    <section class="seccion seccion-pendiente" id="analisis" aria-labelledby="titulo-analisis">
+    <!-- PANEL NUEVO -->
+
+    <section class="seccion" id="analisis" aria-labelledby="titulo-analisis">
+
       <p class="etiqueta">Mejora incremental</p>
-      <h2 id="titulo-analisis">Panel de análisis pendiente</h2>
+
+      <h2 id="titulo-analisis">
+        Panel de análisis
+      </h2>
+
       <p>
-        En esta zona se construirá paso a paso la mejora de la semana:
-        indicadores, filtros, resumen por categoría e interpretación automática.
+        Este panel permite interpretar los datos rurales usando filtros,
+        indicadores y resúmenes automáticos.
       </p>
-      <p class="nota">
-        Estado inicial: el panel todavía no analiza datos. El estudiante verá
-        la mejora cuando agregue HTML, CSS y JavaScript durante la clase.
-      </p>
+
+      <div class="panel-analisis">
+
+        <div class="filtros">
+
+          <label for="filtroCategoria">
+            Filtrar por categoría
+          </label>
+
+          <select id="filtroCategoria">
+            <option value="todas">Todas</option>
+            <option value="Agricultura">Agricultura</option>
+            <option value="Alimentos">Alimentos</option>
+            <option value="Artesanías">Artesanías</option>
+            <option value="Servicios">Servicios</option>
+          </select>
+
+        </div>
+
+        <div class="kpis">
+
+          <article class="kpi">
+            <h3>Total registros</h3>
+            <strong id="kpiRegistros">0</strong>
+          </article>
+
+          <article class="kpi">
+            <h3>Cantidad total</h3>
+            <strong id="kpiCantidad">0</strong>
+          </article>
+
+          <article class="kpi">
+            <h3>Valor total</h3>
+            <strong id="kpiValor">$0</strong>
+          </article>
+
+        </div>
+
+        <div class="resumen-categorias">
+
+          <h3>Resumen por categoría</h3>
+
+          <ul id="listaCategorias"></ul>
+
+        </div>
+
+        <div class="interpretacion">
+
+          <h3>Interpretación automática</h3>
+
+          <p id="textoInterpretacion"></p>
+
+        </div>
+
+      </div>
+
     </section>
+
   </main>
 
   <footer class="footer">
-    <p>AgroDatos El Progreso · Proyecto base para entrega incremental</p>
+    <p>
+      AgroDatos El Progreso · Proyecto base para entrega incremental
+    </p>
   </footer>
+
   <script src="script.js"></script>
 </body>
 </html>
+```
